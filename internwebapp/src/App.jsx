@@ -107,8 +107,7 @@ export default function App() {
       {/* HEADER */}
       <header className="header">
         <div className="container header-content">
-          <h1 className="logo">🛒 GroceryMart</h1>
-
+          <h1 className="logo">🛒 Grocery Mart</h1>
           <nav className="nav-links">
             <a href="#">Home</a>
             <a href="#">Shop</a>
